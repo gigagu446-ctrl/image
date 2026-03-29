@@ -1,0 +1,170 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+</head>
+
+<body>
+  <header>
+    <img src="/A37f06a31d3bc4969a541af5d4369c519p.png" alt="" id="logo">
+
+    <form id="searchForm">
+      <input id="search" type="text" placeholder="Search..." autocomplete="off" />
+      <span class="material-symbols-outlined search-icon">search</span>
+    </form>
+
+    <nav>
+      <ul>
+        <li><span class="material-symbols-outlined nav-icon">home</span>Home</li>
+        <li><span class="material-symbols-outlined nav-icon">info</span>About</li>
+        <li><span class="material-symbols-outlined nav-icon">contact_mail</span>Contact</li>
+      </ul>
+    </nav>
+    <section class="card">
+      <label for="color" class="label">Choose a background</label>
+      <select id="color" class="select">
+        <option value="" selected>Normal</option>
+        <option value="red">Red</option>
+        <option value="orange">Orange</option>
+        <option value="yellow">Yellow</option>
+        <option value="green">Green</option>
+        <option value="teal">Teal</option>
+        <option value="blue">Blue</option>
+        <option value="purple">Purple</option>
+      </select>
+    </section>
+
+
+  </header>
+  <div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide"><img src="images.jpg" alt=""></div>
+      <div class="swiper-slide"><img src="image3.jpg" alt=""></div>
+      <div class="swiper-slide"><img src="2.jpg" alt=""></div>
+      <div class="swiper-slide"><img src="niga.jpg" alt=""></div>
+      <div class="swiper-slide"><img src="3.jpg" alt=""></div>
+      <div class="swiper-slide"><img src="images.jpg" alt=""></div>
+      <div class="swiper-slide"><img src="image3.jpg" alt=""></div>
+      <div class="swiper-slide"><img src="2.jpg" alt=""></div>
+      <div class="swiper-slide"><img src="niga.jpg" alt=""></div>
+      <div class="swiper-slide"><img src="3.jpg" alt=""></div>
+      <div class="swiper-slide"><img src="images.jpg" alt=""></div>
+      <div class="swiper-slide"><img src="image3.jpg" alt=""></div>
+      <div class="swiper-slide"><img src="2.jpg" alt=""></div>
+      <div class="swiper-slide"><img src="niga.jpg" alt=""></div>
+      <div class="swiper-slide"><img src="3.jpg" alt=""></div>
+      <div class="swiper-slide"><img src="images.jpg" alt=""></div>
+      <div class="swiper-slide"><img src="image3.jpg" alt=""></div>
+      <div class="swiper-slide"><img src="2.jpg" alt=""></div>
+    </div>
+    <div class="swiper-pagination"></div>
+  </div>
+
+  <section class="images-wrapper">
+    <div class="images"><img src="images.jpg" alt="">
+                         <p>Paragraph text</p></div>
+    <div class="images"><img src="images.jpg" alt="">
+                         <p>Paragraph text</p></div>
+    <div class="images"><img src="images.jpg" alt="">
+                         <p>Paragraph text</p></div>
+    <div class="images"><img src="images.jpg" alt="">
+                         <p>Paragraph text</p></div>
+
+  </section>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-brand">
+        <img src="/A37f06a31d3bc4969a541af5d4369c519p.png" alt="Logo" class="footer-logo">
+        <span>Shopify</span>
+      </div>
+      <p>Your trusted place for premium products and fast delivery.</p>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Support</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Shopify. All rights reserved.</span>
+      <div class="social-icons">
+        <span class="material-symbols-outlined">facebook</span>
+        <span class="material-symbols-outlined">twitter</span>
+        <span class="material-symbols-outlined">instagram</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+
+  <script>
+    var swiper = new Swiper(".mySwiper", {
+      slidesPerView: 3,
+      grid: {
+        rows: 2,
+      },
+      spaceBetween: 30,
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+      },
+    });
+  </script>
+  <script>
+    const form = document.getElementById('searchForm');
+    const input = document.getElementById('search');
+
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const value = input.value.trim();
+      if (!value) return;
+
+      console.log('Searching for', value);
+      alert(`Searching for: ${value}`);
+    });
+    const colorSelect = document.getElementById('color');
+    const getBackgroundFor = (value) => {
+      switch (value) {
+        case 'red':
+          return 'radial-gradient(circle at top, rgba(255, 120, 120, 0.95) 0%, #2a0e0e 80%)';
+        case 'orange':
+          return 'radial-gradient(circle at top, rgba(255, 175, 90, 0.95) 0%, #3b1f08 80%)';
+        case 'yellow':
+          return 'radial-gradient(circle at top, rgba(255, 220, 120, 0.95) 0%, #302b0a 80%)';
+        case 'green':
+          return 'radial-gradient(circle at top, rgba(120, 255, 170, 0.95) 0%, #081a0b 80%)';
+        case 'teal':
+          return 'radial-gradient(circle at top, rgba(120, 255, 240, 0.95) 0%, #061c1b 80%)';
+        case 'blue':
+          return 'radial-gradient(circle at top, rgba(120, 180, 255, 0.95) 0%, #0b1a3a 80%)';
+        case 'purple':
+          return 'radial-gradient(circle at top, rgba(190, 140, 255, 0.95) 0%, #190d3c 80%)';
+        default:
+          return '';
+      }
+    };
+    const applyBackground = () => {
+      const value = colorSelect.value;
+      document.body.style.background = getBackgroundFor(value) || 'radial-gradient(circle at top, #2f80ed 0%, #0b1a3a 75%)';
+
+      // Keep the dropdown visible in a dark UI by ensuring the card stays readable.
+      document.querySelectorAll('.card').forEach((card) => {
+        card.style.borderColor = value
+          ? 'rgba(255, 255, 255, 0.34)'
+          : 'rgba(255, 255, 255, 0.18)';
+      });
+    };
+    colorSelect.addEventListener('change', applyBackground);
+
+  </script>
+</body>
+
+</html>
